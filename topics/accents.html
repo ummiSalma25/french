@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d83067">
+<title>Les accents | Mon Français</title>
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png"><link rel="shortcut icon" href="../favicon/favicon.ico" type="image/x-icon"><link rel="manifest" href="../favicon/site.webmanifest">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="../index.css" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4f82f7d87a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="navbar sticky-top">
+  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fa-solid fa-feather-pointed me-2"></i>Mon Français</a></div>
+</nav>
+
+<header class="page-head">
+  <div class="container">
+    <a class="back" href="../index.html"><i class="fa-solid fa-arrow-left me-1"></i>All topics</a>
+    <h1 class="mt-2">Les accents</h1>
+    <p>The five French accents and what they do</p>
+  </div>
+</header>
+
+<main class="container py-5">
+  <section class="note">
+    <h2>The big idea</h2>
+    <p>Accents are the little marks on letters. They do two jobs: they tell you how a word sounds, and they separate two words that would otherwise look the same, like <b>ou</b> (or) and <b>où</b> (where). There are 5 accents.</p>
+  </section>
+
+  <section class="note">
+    <h2>1. L'accent aigu (é)</h2>
+    <p>Only used on the letter <b>e</b>. It gives the "hay" sound, like the "ay" in "say". Examples: <b>café</b> (coffee), <b>école</b> (school), <b>université</b>, <b>expérience</b>, <b>compréhension</b>.</p>
+  </section>
+
+  <section class="note">
+    <h2>2. L'accent grave (è, à, ù)</h2>
+    <p>Used on <b>e</b>, <b>a</b> and <b>u</b>. On the letter e it changes the sound to "air". On a and u it changes nothing about the sound. Examples: <b>père</b> (father), <b>mère</b> (mother), <b>frère</b> (brother), <b>achète</b> (buys), <b>préfère</b> (prefers), <b>où</b> (where), <b>voilà</b> (here you go).</p>
+  </section>
+
+  <section class="note">
+    <h2>3. L'accent circonflexe (â, ê, î, ô, û)</h2>
+    <p>The little "roof" or upside-down v. It can sit on almost any vowel. On e it also gives the "air" sound, and on the other vowels the sound stays the same. Examples: <b>gâteau</b> (cake), <b>tête</b> (head), <b>être</b> (to be), <b>même</b> (same), <b>dîner</b> (dinner), <b>île</b> (island), <b>hôtel</b>, <b>hôpital</b>, <b>bien sûr</b> (of course).</p>
+  </section>
+
+  <section class="note">
+    <h2>4. Le tréma (ë, ï, ü)</h2>
+    <p>Two dots, used on <b>e</b>, <b>i</b> and <b>u</b>. It follows the same idea as the others, but its real job is to tell you to say the letter before it separately instead of blending the two. Examples: <b>maïs</b> (corn, said "mah-eess"), <b>haïr</b> (to hate), <b>Noël</b> (Christmas), <b>Israël</b>. Very few words use it.</p>
+  </section>
+
+  <section class="note">
+    <h2>5. La cédille (ç)</h2>
+    <p>A little tail that only goes under the letter <b>c</b>. It turns the hard "k" sound into a soft "s" sound. Examples: <b>garçon</b> (boy), <b>français</b> (French), <b>reçu</b> (receipt), <b>commençons</b> (let's start).</p>
+  </section>
+
+  <section class="note">
+    <h2>Two sound tricks</h2>
+    <ul>
+      <li><b>oi</b> sounds like "wa": <b>point</b> sounds like "pwan", <b>moins</b> like "mwan", <b>boissons</b> like "bwa-son".</li>
+      <li>A single <b>s</b> between two vowels sounds like a "z", and a double <b>ss</b> sounds like a sharp "s". So <b>poison</b> (poison) is "pwa-zon" and <b>poisson</b> (fish) is "pwa-son". One letter changes the whole word.</li>
+    </ul>
+  </section>
+
+  <h2 class="mt-5 mb-3">More examples, by accent</h2>
+  <p class="small">Tap a word to hear it.</p>
+  <div id="more"></div>
+
+  <h2 class="mt-5 mb-3">Words with accents</h2>
+  <div id="vocab" class="table-wrap"></div>
+
+  <h2 class="mt-5 mb-3">Test yourself</h2>
+  <div id="quiz" class="quiz"></div>
+</main>
+
+<footer>Keep going, one topic at a time.</footer>
+<script>
+const mk=(a,b)=>`<button class="chip" data-say="${b}"><b>${a}</b>${b}</button>`;
+const G=[
+['Accent aigu (é)',[['baby','bébé'],['summer','été'],['market','marché'],['doctor','médecin'],['television','télévision'],['key','clé'],['lunch','déjeuner'],['repeat','répéter']]],
+['Accent grave (è, à, ù)',[['very','très'],['after','après'],['problem','problème'],['college','collège'],['light','lumière'],['river','rivière'],['behind','derrière'],['there','là']]],
+['Accent circonflexe (â, ê, î, ô, û)',[['forest','forêt'],['window','fenêtre'],['castle','château'],['pancake','crêpe'],['garment','vêtement'],['age','âge'],['grace','grâce'],['role','rôle']]],
+['Tréma (ë, ï, ü)',[['naive','naïf'],['heroine','héroïne'],['coincidence','coïncidence'],['Jamaica','Jamaïque'],['canoe','canoë'],['mosaic','mosaïque'],['hearing','ouïe'],['acute','aiguë']]],
+['Cédille (ç)',[['that / it','ça'],['way / manner','façon'],['lesson','leçon'],['front of a building','façade'],['disappointed','déçu'],['preview','aperçu'],['ice cube','glaçon'],['merchant','commerçant']]]
+];
+document.getElementById('more').innerHTML=G.map(g=>`<details class="acc"><summary>${g[0]}</summary><div class="chips">${g[1].map(p=>mk(p[0],p[1])).join('')}</div></details>`).join('');
+const LESSON={
+id:'accents',
+vocab:[
+['café','coffee','ka-fay'],['école','school','ay-kol'],['université','university','oo-nee-vehr-see-tay'],
+['père','father','pair'],['mère','mother','mair'],['frère','brother','frair'],['achète','buys','ah-shet'],
+['préfère','prefers','pray-fair'],['élève','student / pupil','ay-lev'],['où','where','oo'],['voilà','here you go','vwah-lah'],
+['gâteau','cake','gah-toh'],['tête','head','tet'],['être','to be','etr'],['même','same / even','mem'],
+['dîner','dinner / to dine','dee-nay'],['île','island','eel'],['hôtel','hotel','oh-tel'],['hôpital','hospital','oh-pee-tal'],
+['bien sûr','of course','byan soor'],['maïs','corn','mah-eess'],['Noël','Christmas','noh-el'],
+['garçon','boy','gar-son'],['français','French','fron-say'],['reçu','receipt','ruh-soo'],['commençons',"let's start",'ko-mon-son'],
+['bébé','baby'],['marché','market'],['clé','key'],['très','very'],['là','there'],['forêt','forest'],['fenêtre','window'],['château','castle'],['ça','that / it'],['leçon','lesson'],['glaçon','ice cube'],['naïf','naive'],['poison','poison','pwa-zon'],['poisson','fish','pwa-son'],['moins','less','mwan'],['boissons','drinks','bwa-son']
+],
+extra:[
+['How many accents does French have?',['3','5','7'],1,'Aigu, grave, circonflexe, tréma and cédille.'],
+['Which accent goes only on the letter e?',['aigu','grave','cédille'],0,'Think of é in café.'],
+['Which accent turns a hard c into a soft "s" sound?',['tréma','cédille','aigu'],1,'It looks like a little tail.'],
+['Which accent looks like a little roof?',['circonflexe','grave','tréma'],0,'^'],
+['Which accent is two dots?',['tréma','aigu','cédille'],0,'Think of Noël.'],
+['Which accent is on "café"?',['aigu','grave','circonflexe'],0,'The mark goes up to the right.'],
+['Which accent is on "père"?',['aigu','grave','tréma'],1,'The mark goes down to the right.']
+]
+};
+</script>
+<script src="../index.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d83067">
+<title>Les noms | Mon Français</title>
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png"><link rel="shortcut icon" href="../favicon/favicon.ico" type="image/x-icon"><link rel="manifest" href="../favicon/site.webmanifest">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="../index.css" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4f82f7d87a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="navbar sticky-top">
+  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fa-solid fa-feather-pointed me-2"></i>Mon Français</a></div>
+</nav>
+
+<header class="page-head">
+  <div class="container">
+    <a class="back" href="../index.html"><i class="fa-solid fa-arrow-left me-1"></i>All topics</a>
+    <h1 class="mt-2">Les noms</h1>
+    <p>Nouns, gender, family words and job titles</p>
+  </div>
+</header>
+
+<main class="container py-5">
+  <section class="note">
+    <h2>The big idea</h2>
+    <p>Every French noun (<b>un nom</b>) is either masculine or feminine, even things like a table or a sofa. That's what "gender" means in French. The gender decides which little word goes in front of it (le or la, un or une), so learn each noun together with its little word.</p>
+    <p class="mb-0">Nouns come in three kinds: <b>les noms animés</b> (people and animals), <b>les noms inanimés</b> (objects) and <b>les noms abstraits</b> (ideas and feelings).</p>
+  </section>
+
+  <section class="note">
+    <h2>People and animals</h2>
+    <p>For people and animals, the gender follows the person: a man is masculine and a woman is feminine. Often the word changes a little: <b>l'ami</b> (male friend) and <b>l'amie</b> (female friend), <b>le chat</b> and <b>la chatte</b>, <b>le chien</b> and <b>la chienne</b>.</p>
+    <div class="tip"><i class="fa-solid fa-lightbulb"></i><b>L'</b> is used instead of le or la when the word starts with a vowel or a silent h: <b>l'ami</b>, <b>l'amie</b>, <b>l'homme</b>, <b>l'oncle</b>. You can't tell the gender from l' alone, so notice the word itself.</div>
+  </section>
+
+  <section class="note">
+    <h2>Things and ideas</h2>
+    <p>Objects and abstract words have no obvious gender, so you learn them by heart, or you read the ending. The next section shows the patterns.</p>
+  </section>
+
+  <section class="note">
+    <h2>Endings that give the gender away</h2>
+    <p><b>Usually feminine:</b> <b>-sion, -tion, -xion, -ence, -ance, -té, -ale, -ole, -ie, -ure, -ude, -aison</b>. Examples: <i>la compréhension, l'information, la connexion, la patience, la connaissance, la beauté, la cathédrale, la biologie, l'anatomie, la nature, la certitude, l'école, la raison, la saison</i>.</p>
+    <p><b>Usually masculine:</b> <b>-isme, -asme, -eau, -ment, -age, -acle</b>. Examples: <i>le classicisme, l'enthousiasme, le gâteau, le bateau, le commencement, le village, le message, le miracle, l'avancement</i>.</p>
+    <div class="tip"><i class="fa-solid fa-lightbulb"></i>These are patterns, not laws. A few words break them, for example <b>la page</b> and <b>la plage</b> are feminine even though they end in -age. When in doubt, learn the word with its article.</div>
+  </section>
+
+  <section class="note">
+    <h2>Jobs, nationalities and religions</h2>
+    <p>Words for jobs, nationalities and religions usually have a masculine and a feminine form. The feminine often just adds an <b>e</b> (<i>l'avocat, l'avocate</i>), or changes the ending: <b>-eur</b> becomes <b>-euse</b> or <b>-rice</b>, and <b>-ien</b> becomes <b>-ienne</b>.</p>
+  </section>
+  <div id="jobs"></div>
+
+  <section class="note mt-4">
+    <h2>Words ending in -ment</h2>
+    <p>Many words ending in <b>-ment</b> are adverbs, which describe how something happens. They're like English words ending in "-ly". Open the list below to hear them.</p>
+  </section>
+  <div id="ment"></div>
+
+  <h2 class="mt-5 mb-3">Words to know</h2>
+  <div id="vocab" class="table-wrap"></div>
+
+  <h2 class="mt-5 mb-3">Test yourself</h2>
+  <div id="quiz" class="quiz"></div>
+</main>
+
+<footer>Keep going, one topic at a time.</footer>
+<script>
+const mk=(a,b)=>`<button class="chip" data-say="${b}"><b>${a}</b>${b}</button>`;
+const box=(t,items)=>`<details class="acc"><summary>${t}</summary><div class="chips">${items.join('')}</div></details>`;
+const J=[['le président','la présidente'],["l'avocat","l'avocate"],['le directeur','la directrice'],['le conducteur','la conductrice'],['le tuteur','la tutrice'],['le vendeur','la vendeuse'],['le danseur','la danseuse'],['le chanteur','la chanteuse'],["l'ingénieur","l'ingénieure"],['le mécanicien','la mécanicienne'],['le pharmacien','la pharmacienne'],["l'informaticien","l'informaticienne"]];
+const E=['président / présidente','lawyer','director','driver','tutor','vendor / salesperson','dancer','singer','engineer','mechanic','pharmacist','IT person'];
+document.getElementById('jobs').innerHTML=box('Job titles: masculine and feminine',J.map((p,i)=>mk(E[i],p[0]+' / '+p[1])));
+document.getElementById('ment').innerHTML=box('Words ending in -ment',[['évidemment','evidently'],['absolument','absolutely'],['particulièrement','particularly'],['spécialement','specially'],['profondément','profoundly'],['rapidement','rapidly'],['actuellement','currently'],['justement','exactly / precisely']].map(p=>mk(p[1],p[0])));
+const LESSON={
+id:'noms',
+vocab:[
+['le garçon','the boy'],['la femme','the woman / wife'],['l\'homme','the man'],['le père','the father'],['la mère','the mother'],
+['le grand-père','the grandfather'],['la grand-mère','the grandmother'],['le fils','the son'],['la fille','the daughter / girl'],
+['le frère','the brother'],['la sœur','the sister'],['le beau-frère','the brother-in-law'],['la belle-sœur','the sister-in-law'],
+['le beau-père','the father-in-law'],['la belle-mère','the mother-in-law'],['le neveu','the nephew'],['la nièce','the niece'],['le petit-ami','the boyfriend (formal)'],['la petite-amie','the girlfriend (formal)'],['le cousin','the cousin (male)'],
+['la cousine','the cousin (female)'],['l\'oncle','the uncle'],['la tante','the aunt'],['le fiancé','the fiancé'],['la fiancée','the fiancée'],
+['le mari','the husband'],['le voisin','the neighbour (male)'],['la voisine','the neighbour (female)'],['le petit-fils','the grandson'],
+['la petite-fille','the granddaughter'],['le copain','the boyfriend'],['la copine','the girlfriend'],['l\'ami','the male friend'],['l\'amie','the female friend'],
+['le chat','the male cat'],['la chatte','the female cat'],['le chien','the male dog'],['la chienne','the female dog'],
+['le canapé','the sofa'],['la table','the table'],['l\'ordinateur portable','the laptop'],['le ventilateur','the fan'],['le sac','the bag'],
+['la télévision','the television'],['l\'armoire','the wardrobe'],['la climatisation','the air conditioner'],['le miroir','the mirror'],['le fauteuil','the armchair'],
+['l\'expérience','the experience'],['l\'émotion','the emotion'],['la connaissance','the knowledge'],['la bénédiction','the blessing'],
+['le bonheur','the happiness'],['la tristesse','the sadness'],['le commencement','the beginning'],['la terminaison','the ending'],['la patience','the patience'],
+['l\'âge','the age'],['le village','the village'],['le message','the message'],['le miracle','the miracle'],['l\'avancement','the advancement'],['l\'école','the school'],['la raison','the reason'],['la saison','the season'],['le bateau','the boat'],['le gâteau','the cake']
+],
+extra:[
+['Is "la patience" masculine or feminine?',['feminine','masculine'],0,'It ends in -ence.'],
+['Is "le message" masculine or feminine?',['masculine','feminine'],0,'It ends in -age.'],
+['Which ending is usually feminine?',['-tion','-ment','-isme'],0,'La connexion, l\'information.'],
+['Which ending is usually masculine?',['-ment','-sion','-té'],0,'Le commencement.'],
+['What is the feminine of "le danseur"?',['la danseuse','la danseure','la danseuse-e'],0,'-eur often becomes -euse.'],
+['What is the feminine of "le pharmacien"?',['la pharmacienne','la pharmacien','la pharmacieuse'],0,'-ien becomes -ienne.'],
+['Which little word do you use before "ami"?',["l'",'le','la'],0,'It starts with a vowel.'],
+['Which is the male friend?',["l'ami","l'amie"],0,'Add an e for a woman.']
+]
+};
+</script>
+<script src="../index.js"></script>
+</body>
+</html>

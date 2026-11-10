@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d83067">
+<title>Exercices | Mon Français</title>
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png"><link rel="shortcut icon" href="../favicon/favicon.ico" type="image/x-icon"><link rel="manifest" href="../favicon/site.webmanifest">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="../index.css" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4f82f7d87a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="navbar sticky-top">
+  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fa-solid fa-feather-pointed me-2"></i>Mon Français</a></div>
+</nav>
+
+<header class="page-head">
+  <div class="container">
+    <a class="back" href="../index.html"><i class="fa-solid fa-arrow-left me-1"></i>All topics</a>
+    <h1 class="mt-2">Exercices</h1>
+    <p>Fill-in practice, listening and reading</p>
+  </div>
+</header>
+
+<main class="container py-5">
+  <section class="note">
+    <h2>How it works</h2>
+    <p class="mb-0">Pick a set. The first five fill in the blanks (like your homework), then there are three listening sets and a reading set. Each round gives you 15 questions, 5 easy, 5 medium and 5 harder, picked at random from a bigger bank, so a retake feels different. Every question has a hint, and missed ones come back at the end.</p>
+  </section>
+
+  <div id="sets" class="mt-4"></div>
+  <section class="note mt-2"><div id="pintro"></div></section>
+  <div id="quiz" class="quiz mt-3"></div>
+</main>
+
+<footer>Keep going, one topic at a time.</footer>
+<script>
+const PRACTICE=[
+{id:'definis',t:'Définis',type:0,opts:['Le','La',"L'",'Les'],hint:'Le = masculine, La = feminine, L\' = starts with a vowel or silent h, Les = plural.',
+intro:'<h2>Les articles définis</h2><p class="mb-0">Fill each blank with <b>le, la, l\' or les</b>.</p>',
+items:[['___ chat est noir.','Le',0,'The cat is black.'],['___ table est grande.','La',0,'The table is big.'],['___ fenêtre est ouverte.','La',0,'The window is open.'],['___ frère de Marie est grand.','Le',0,'Marie\'s brother is tall.'],['___ cuisine est propre.','La',0,'The kitchen is clean.'],['___ musée est fermé.','Le',0,'The museum is closed.'],
+["___ avion est rapide.","L'",1,'The plane is fast.'],["___ histoire est longue.","L'",1,'The story is long.'],["___ homme est fatigué.","L'",1,'The man is tired.'],["___ eau est froide.","L'",1,'The water is cold.'],["___ hôpital est grand.","L'",1,'The hospital is big.'],["___ amie de Sara arrive.","L'",1,'Sara\'s friend is arriving.'],
+['___ filles chantent bien.','Les',2,'The girls sing well.'],['___ oranges sont sucrées.','Les',2,'The oranges are sweet.'],['___ enfants dorment.','Les',2,'The children are sleeping.'],['___ hôtels sont chers.','Les',2,'The hotels are expensive.'],['___ télévision est cassée.','La',2,'The television is broken.'],['___ voisins sont gentils.','Les',2,'The neighbours are kind.']]},
+
+{id:'avecsans',t:'Avec / sans',type:1,hint:'After avec or sans with an abstract noun, use no article. Type just the noun.',
+intro:'<h2>Avec / sans + abstract nouns</h2><p class="mb-0">Type the abstract noun from the English hint. <b>No article</b> (no le, la, l\' or les). Accents are optional.</p>',
+items:[['Elle chante avec ___. (joy)','joie',0],['Il répond avec ___. (kindness)','gentillesse',0],['Ils vivent sans ___. (hope)','espoir',0],['Il écoute avec ___. (calm)','calme',0],['Elle parle avec ___. (love)','amour',0],['Il rentre sans ___. (sadness)','tristesse',0],
+['Il travaille avec ___. (honesty)','honnêteté',1],['Elle regarde avec ___. (curiosity)','curiosité',1],['Nous saluons avec ___. (respect)','respect',1],['Il dit oui sans ___. (doubt)','doute',1],['Elle sourit avec ___. (pride)','fierté',1],['Ils répondent avec ___. (politeness)','politesse',1],
+['Il attend avec ___. (worry)','inquiétude',2],['Elle travaille sans ___. (effort)','effort',2],['Il parle avec ___. (confidence)','confiance',2],['Elle part sans ___. (shame)','honte',2],['Il remercie avec ___. (gratitude)','gratitude',2],['Nous vivons avec ___. (happiness)','bonheur',2]]},
+
+{id:'contra',t:'Avec à',type:0,opts:['au','à la',"à l'",'aux'],hint:'à + le = au, à + la = à la, à + l\' = à l\', à + les = aux. It means to the, at the or in the.',
+intro:'<h2>La contraction avec à</h2><p class="mb-0">Choose <b>au, à la, à l\' or aux</b>.</p>',
+items:[['Il va ___ parc.','au',0,'He goes to the park.'],['Nous sommes ___ bibliothèque.','à la',0,'We are in the library.'],['Elle parle ___ voisin.','au',0,'She talks to the neighbour.'],['Je suis ___ gare.','à la',0,'I am at the station.'],['Tu vas ___ musée ?','au',0,'Are you going to the museum?'],['Elles sont ___ cuisine.','à la',0,'They are in the kitchen.'],
+['Il travaille ___ hôpital.',"à l'",1,'He works at the hospital.'],['Je pense ___ examen.',"à l'",1,'I am thinking about the exam.'],['Nous allons ___ aéroport.',"à l'",1,'We are going to the airport.'],['Elle répond ___ amie de Paul.',"à l'",1,'She answers Paul\'s friend.'],['Je suis ___ église.',"à l'",1,'I am in the church.'],['Il parle ___ avocat.',"à l'",1,'He talks to the lawyer.'],
+['Je parle ___ voisins.','aux',2,'I talk to the neighbours.'],['Nous allons ___ Philippines.','aux',2,'We are going to the Philippines.'],['Ils habitent ___ Seychelles.','aux',2,'They live in the Seychelles.'],['Je réponds ___ lettres.','aux',2,'I answer the letters.'],['Tu parles ___ enfants ?','aux',2,'Are you talking to the children?'],['Il joue ___ cartes.','aux',2,'He plays cards.']]},
+
+{id:'contrade',t:'Avec de',type:0,opts:['du','de la',"de l'",'des'],hint:'de + le = du, de + la = de la, de + l\' = de l\', de + les = des. It means of the, from the or about the.',
+intro:'<h2>La contraction avec de</h2><p class="mb-0">Choose <b>du, de la, de l\' or des</b>.</p>',
+items:[['Je reviens ___ stade.','du',0,'I am coming back from the stadium.'],['Elle sort ___ cuisine.','de la',0,'She is leaving the kitchen.'],['Il parle ___ film.','du',0,'He is talking about the film.'],['Le nom ___ ville est long.','de la',0,'The name of the city is long.'],['Je viens ___ Ghana.','du',0,'I come from Ghana.'],['Nous parlons ___ voyage.','du',0,'We are talking about the trip.'],
+["Je reviens ___ aéroport.","de l'",1,'I am coming back from the airport.'],["Elle parle ___ examen.","de l'",1,'She is talking about the exam.'],["Le directeur ___ hôpital est gentil.","de l'",1,'The hospital director is kind.'],["Je viens ___ église.","de l'",1,'I am coming from the church.'],["Il sort ___ hôtel.","de l'",1,'He is leaving the hotel.'],["Le nom ___ université est long.","de l'",1,'The name of the university is long.'],
+['Je parle ___ voisins.','des',2,'I am talking about the neighbours.'],['Elle revient ___ États-Unis.','des',2,'She is coming back from the United States.'],['Il vient ___ Seychelles.','des',2,'He comes from the Seychelles.'],['Les clés ___ enfants sont ici.','des',2,'The children\'s keys are here.'],['Le prix ___ livres est bas.','des',2,'The price of the books is low.'],['Nous parlons ___ problèmes.','des',2,'We are talking about the problems.']]},
+
+{id:'mixte',t:'Mélange à / de',type:0,opts:['au','à la',"à l'",'aux','du','de la',"de l'",'des'],hint:'à means to, at or in. de means from, of or about. Decide which, then match the article.',
+intro:'<h2>Mixed review: à or de?</h2><p class="mb-0">First decide between <b>à</b> and <b>de</b>, then pick the right form. The same noun can take either one, so read the verb.</p>',
+items:[['Il va ___ stade.','au',0,'He goes to the stadium.'],['Il revient ___ stade.','du',0,'He comes back from the stadium.'],['Elle est ___ cuisine.','à la',0,'She is in the kitchen.'],['Elle sort ___ cuisine.','de la',0,'She leaves the kitchen.'],['Je parle ___ garçon.','au',0,'I talk to the boy.'],['Nous parlons ___ garçon.','du',0,'We talk about the boy.'],
+["Je suis ___ aéroport.","à l'",1,'I am at the airport.'],["Je viens ___ aéroport.","de l'",1,'I come from the airport.'],["Il téléphone ___ ami.","à l'",1,'He phones the friend.'],["Il parle ___ ami.","de l'",1,'He talks about the friend.'],["Nous allons ___ hôtel.","à l'",1,'We go to the hotel.'],["Nous revenons ___ hôtel.","de l'",1,'We come back from the hotel.'],
+['Je réponds ___ lettres.','aux',2,'I answer the letters.'],['Je parle ___ lettres.','des',2,'I talk about the letters.'],['Ils vont ___ Seychelles.','aux',2,'They go to the Seychelles.'],['Ils reviennent ___ Seychelles.','des',2,'They come back from the Seychelles.'],['Elle téléphone ___ parents.','aux',2,'She phones the parents.'],['Elle parle ___ parents.','des',2,'She talks about the parents.']]}
+,
+{id:'ecouter1',t:'Écouter : le sens',type:0,auto:1,pre:'',hint:'Tap the speaker as many times as you like.',
+intro:'<h2>Écouter : what does it mean?</h2><p class="mb-0">Tap the speaker, listen, then pick the meaning. You can replay it as often as you want. Everything here is from your lessons. If you hear no French voice, your device may need a French voice installed.</p>',
+items:[["Listen. What does it mean?","hello / good morning",0,"",null,"bonjour"],["Listen. What does it mean?","thank you",0,"",null,"merci"],["Listen. What does it mean?","goodbye",0,"",null,"au revoir"],["Listen. What does it mean?","good evening",0,"",null,"bonsoir"],["Listen. What does it mean?","good night",0,"",null,"bonne nuit"],["Listen. What does it mean?","see you tomorrow",0,"",null,"à demain"],
+["Listen. What does it mean?","how is it going?",1,"",null,"comment ça va ?"],["Listen. What does it mean?","I am doing well",1,"",null,"je vais bien"],["Listen. What does it mean?","it is hot",1,"",null,"il fait chaud"],["Listen. What does it mean?","it is raining",1,"",null,"il pleut"],["Listen. What does it mean?","happy birthday",1,"",null,"bon anniversaire"],["Listen. What does it mean?","see you soon",1,"",null,"à bientôt"],
+["Listen. What does it mean?","I am at the market",2,"",null,"je suis au marché"],["Listen. What does it mean?","she is in the library",2,"",null,"elle est à la bibliothèque"],["Listen. What does it mean?","I come from Nigeria",2,"",null,"je viens du Nigeria"],["Listen. What does it mean?","it is windy",2,"",null,"il y a du vent"],["Listen. What does it mean?","we are going to the museum",2,"",null,"nous allons au musée"],["Listen. What does it mean?","a good day",2,"",null,"une bonne journée"]]},
+
+{id:'ecouter2',t:'Écouter : les nombres',type:0,auto:1,pre:'',hint:'Say the number back to yourself after you hear it.',
+intro:'<h2>Écouter : which number?</h2><p class="mb-0">Listen to the number and pick the digits. It starts easy and moves into the harder numbers from the numbers page.</p>',
+items:[["Listen. Which number do you hear?","3",0,"",null,"trois"],["Listen. Which number do you hear?","7",0,"",null,"sept"],["Listen. Which number do you hear?","10",0,"",null,"dix"],["Listen. Which number do you hear?","15",0,"",null,"quinze"],["Listen. Which number do you hear?","20",0,"",null,"vingt"],["Listen. Which number do you hear?","12",0,"",null,"douze"],
+["Listen. Which number do you hear?","21",1,"",null,"vingt et un"],["Listen. Which number do you hear?","32",1,"",null,"trente-deux"],["Listen. Which number do you hear?","45",1,"",null,"quarante-cinq"],["Listen. Which number do you hear?","58",1,"",null,"cinquante-huit"],["Listen. Which number do you hear?","69",1,"",null,"soixante-neuf"],["Listen. Which number do you hear?","18",1,"",null,"dix-huit"],
+["Listen. Which number do you hear?","71",2,"",null,"soixante et onze"],["Listen. Which number do you hear?","80",2,"",null,"quatre-vingts"],["Listen. Which number do you hear?","95",2,"",null,"quatre-vingt-quinze"],["Listen. Which number do you hear?","100",2,"",null,"cent"],["Listen. Which number do you hear?","200",2,"",null,"deux cents"],["Listen. Which number do you hear?","1000",2,"",null,"mille"]]},
+
+{id:'dictee',t:'Dictée',type:1,pre:'',hint:'Type exactly what you hear. Accents are optional.',
+intro:'<h2>Dictée : type what you hear</h2><p class="mb-0">Listen and type the French you hear. Accents are optional for now.</p>',
+items:[["Listen and type it.","bonjour",0,"",null,"bonjour"],["Listen and type it.","merci",0,"",null,"merci"],["Listen and type it.","lundi",0,"",null,"lundi"],["Listen and type it.","mars",0,"",null,"mars"],["Listen and type it.","demain",0,"",null,"demain"],["Listen and type it.","hier",0,"",null,"hier"],
+["Listen and type it.","bonsoir",1,"",null,"bonsoir"],["Listen and type it.","mercredi",1,"",null,"mercredi"],["Listen and type it.","décembre",1,"",null,"décembre"],["Listen and type it.","au revoir",1,"",null,"au revoir"],["Listen and type it.","une maison",1,"",null,"une maison"],["Listen and type it.","le garçon",1,"",null,"le garçon"],
+["Listen and type it.","il fait froid",2,"",null,"il fait froid"],["Listen and type it.","je suis à Lagos",2,"",null,"je suis à Lagos"],["Listen and type it.","je vais au marché",2,"",null,"je vais au marché"],["Listen and type it.","quatre-vingt-dix",2,"",null,"quatre-vingt-dix"],["Listen and type it.","à tout à l'heure",2,"",null,"à tout à l'heure"],["Listen and type it.","nous sommes en deux mille vingt-six",2,"",null,"nous sommes en deux mille vingt-six"]]},
+
+{id:'lire',t:'Lire',type:0,pre:'',hint:'Read the French once, slowly, then answer. Words in the hint are explained for you.',
+intro:'<h2>Lire : short reading questions</h2><p class="mb-0">Read the short French text, then answer in English. Early ones are one sentence. Later ones are a little longer, and the hint explains any new words.</p>',
+items:[["Lis : « Je m'appelle Marie. J'habite au Nigeria. » Where does Marie live?","Nigeria",0,"Au Nigeria means in Nigeria.",["Nigeria","Canada","France"]],
+["Lis : « Aujourd'hui, c'est dimanche. Il fait chaud. » What is the weather like?","Hot",0,"Il fait chaud.",["Hot","Cold","Rainy"]],
+["Lis : « J'ai un frère et trois sœurs. » How many sisters?","3",0,"Trois means 3.",["1","3","2"]],
+["Lis : « Il est midi. » What time is it?","Noon",0,"Midi is noon.",["Noon","Midnight","Evening"]],
+["Lis : « Je suis étudiante. J'étudie l'anglais. » What does she study?","English",0,"J'étudie means I study.",["English","Biology","Music"]],
+["Lis : « Demain, je vais au marché. » When is the market trip?","Tomorrow",0,"Demain means tomorrow.",["Tomorrow","Yesterday","Today"]],
+["Lis : « Hier, j'ai acheté une pizza, un chocolat, un yaourt et des gâteaux. » Which one did the person buy?","A yoghurt",1,"Acheté means bought.",["A yoghurt","A car","A bag"]],
+["Lis : « Mon plat préféré, c'est le riz jollof. J'aime manger le riz jollof et le poulet. » What goes with the rice?","Chicken",1,"Le poulet is chicken.",["Chicken","Fish","Soup"]],
+["Lis : « Elle court tous les matins avec beaucoup d'énergie. » How often does she run?","Every morning",1,"Court means runs.",["Every morning","Every evening","Once a year"]],
+["Lis : « Nous partons en vacances à la fin de cette année. » When do they go on vacation?","At the end of this year",1,"Partons means leave. La fin means the end.",["At the end of this year","Next week","Last year"]],
+["Lis : « Je ne vais pas bien aujourd'hui. » How does the person feel?","Not well",1,"Pas bien means not well.",["Not well","Great","Perfect"]],
+["Lis : « Je suis à la bibliothèque avec mon amie. » Where is the person?","In the library",1,"Avec means with.",["In the library","At school","At home"]],
+["Lis : « Je m'appelle Mary. J'ai un frère et trois sœurs. La dernière fois, je suis allée au musée avec mes nièces et mes sœurs. » Where did Mary go?","To the museum",2,"La dernière fois means last time. Allée means went.",["To the museum","To the market","To the hospital"]],
+["Lis : « Je m'appelle Mary. La dernière fois, je suis allée au musée avec mes nièces et mes sœurs. » Who went with Mary?","Her nieces and sisters",2,"Nièces means nieces.",["Her nieces and sisters","Her brother","Her parents"]],
+["Lis : « Marie est mon amie. J'ai vu mon amie Marie hier, et elle est venue chez moi. » Who came to the speaker's house?","Marie",2,"Chez moi means to my place. Venue means came.",["Marie","The neighbour","The speaker's brother"]],
+["Lis : « Peut-être plus tard, je pourrais visiter le cinéma pour regarder un nouveau film. » What might the person do later?","Go to the cinema",2,"Peut-être means maybe. Regarder means to watch.",["Go to the cinema","Cook rice","Go to school"]],
+["Lis : « Demain, c'est dimanche. Je vais aussi me reposer. » What day is tomorrow?","Sunday",2,"Aussi means also. Me reposer means to rest.",["Sunday","Saturday","Monday"]],
+["Lis : « Pour mon plat préféré, je peux avoir du riz et du poulet n'importe quel jour. » What can the person eat any day?","Rice and chicken",2,"N'importe quel jour means any day.",["Rice and chicken","Pizza and cake","Soup and bread"]]]}
+];
+</script>
+<script src="../index.js"></script>
+</body>
+</html>

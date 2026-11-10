@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d83067">
+<title>Les prépositions | Mon Français</title>
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png"><link rel="shortcut icon" href="../favicon/favicon.ico" type="image/x-icon"><link rel="manifest" href="../favicon/site.webmanifest">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="../index.css" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4f82f7d87a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="navbar sticky-top">
+  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fa-solid fa-feather-pointed me-2"></i>Mon Français</a></div>
+</nav>
+
+<header class="page-head">
+  <div class="container">
+    <a class="back" href="../index.html"><i class="fa-solid fa-arrow-left me-1"></i>All topics</a>
+    <h1 class="mt-2">Les prépositions</h1>
+    <p>à, de, and how they join with articles and countries</p>
+  </div>
+</header>
+
+<main class="container py-5">
+  <section class="note">
+    <h2>The big idea</h2>
+    <p>A preposition is a small linking word that shows place or direction. The main ones are:</p>
+    <ul class="mb-0">
+      <li><b>à</b> means to, in or at</li>
+      <li><b>de</b> means of, from or about</li>
+      <li><b>sur</b> means on, and <b>dans</b> means in or inside</li>
+      <li><b>devant</b> (in front of), <b>derrière</b> (behind) and <b>avant</b> (before)</li>
+    </ul>
+  </section>
+
+  <section class="note">
+    <h2>Why à changes: au, à la, à l', aux</h2>
+    <p>When <b>à</b> meets <b>le</b> or <b>les</b>, they stick together into one word. With la and l' they stay apart.</p>
+    <ul>
+      <li><b>à + le = au</b> (masculine singular, starts with a consonant): <i>Je vais au musée.</i> (I am going to the museum.) <i>Je suis au marché en ce moment.</i> (I am at the market right now.)</li>
+      <li><b>à + la = à la</b> (feminine singular, starts with a consonant): <i>Je suis à la bibliothèque.</i> (I am in the library.) <i>Tu vas à la gare aujourd'hui ?</i> (Are you going to the train station today?)</li>
+      <li><b>à + l' = à l'</b> (starts with a vowel or silent h, masculine or feminine): <i>Je suis à l'école.</i> (I am at school.) <i>Tu vas à l'hôpital aujourd'hui ?</i></li>
+      <li><b>à + les = aux</b> (plural): <i>Je suis aux États-Unis.</i> <i>Je parle aux membres de ma famille.</i> <i>Il assiste aux funérailles.</i> (He is attending the funeral.)</li>
+    </ul>
+  </section>
+
+  <section class="note">
+    <h2>Why de changes: du, de la, de l', des</h2>
+    <p>It works the same way with <b>de</b> (of, from, about):</p>
+    <ul>
+      <li><b>de + le = du</b>: <i>Je suis le fils du premier ministre.</i> <i>Je viens du restaurant.</i> <i>Je parle du livre.</i> <i>Je viens du Nigeria.</i></li>
+      <li><b>de + la = de la</b>: <i>Il est le frère de la présidente.</i> <i>Une courte histoire de la femme.</i></li>
+      <li><b>de + l' = de l'</b>: <i>Je viens de l'Italie.</i> <i>Je suis l'administrateur de l'université.</i></li>
+      <li><b>de + les = des</b>: <i>Je viens des Seychelles.</i> <i>Le professeur parle des recherches.</i> (The professor is talking about the research.)</li>
+    </ul>
+    <div class="tip"><i class="fa-solid fa-lightbulb"></i>Careful: <b>du</b> and <b>des</b> also mean "some" (the partitive articles from the last lesson). Look at the sentence to know which one it is: "<i>du restaurant</i>" is "from the restaurant", but "<i>du riz</i>" is "some rice".</div>
+  </section>
+
+  <section class="note">
+    <h2>Cities and countries</h2>
+    <p>For a <b>city</b>, always use plain <b>à</b>: <i>Je suis à Lagos. Je suis à Abuja. J'habite à Port Harcourt.</i></p>
+    <p>For a <b>country</b>, the word depends on whether the country is masculine, feminine or plural:</p>
+    <ul>
+      <li><b>Masculine</b> countries take <b>au</b>: <i>J'habite au Nigeria.</i></li>
+      <li><b>Feminine</b> countries (usually ending in -e) take <b>en</b>: <i>Je suis en France.</i></li>
+      <li><b>Plural</b> countries take <b>aux</b>: <i>Je suis aux Philippines.</i></li>
+    </ul>
+    <div class="tip"><i class="fa-solid fa-lightbulb"></i>To say where you come from, <b>de</b> replaces these: <i>Je viens du Nigeria</i>, <i>Je viens de l'Italie</i>, <i>Je viens des Seychelles</i>. For feminine countries, people usually just say <i>Je viens de France</i>.</div>
+  </section>
+  <div id="countries"></div>
+
+  <h2 class="mt-5 mb-3">Words and phrases</h2>
+  <div id="vocab" class="table-wrap"></div>
+
+  <h2 class="mt-5 mb-3">Test yourself</h2>
+  <div id="quiz" class="quiz"></div>
+</main>
+
+<footer>Keep going, one topic at a time.</footer>
+<script>
+const mk=(a,b)=>`<button class="chip" data-say="${b}"><b>${a}</b>${b}</button>`;
+const box=(t,items)=>`<details class="acc"><summary>${t}</summary><div class="chips">${items.join('')}</div></details>`;
+const C=[
+['Masculine countries',[['Nigeria','le Nigeria : au Nigeria'],['Canada','le Canada : au Canada'],['Ghana','le Ghana : au Ghana'],['Senegal','le Sénégal : au Sénégal']]],
+['Feminine countries',[['Switzerland','la Suisse : en Suisse'],['France','la France : en France'],['Italy','l\'Italie : en Italie'],['Germany','l\'Allemagne : en Allemagne']]],
+['Plural countries',[['Netherlands','les Pays-Bas : aux Pays-Bas'],['United States','les États-Unis : aux États-Unis'],['Philippines','les Philippines : aux Philippines'],['Seychelles','les Seychelles : aux Seychelles']]]
+];
+document.getElementById('countries').innerHTML=C.map(g=>box(g[0],g[1].map(p=>mk(p[0],p[1])))).join('');
+const LESSON={
+id:'prepositions',
+vocab:[
+['à','to / in / at'],['de','of / from / about'],['sur','on'],['dans','in / inside'],['devant','in front of'],['derrière','behind'],['avant','before'],
+['au','to the / at the (masculine)'],['à la','to the / at the (feminine)'],['à l\'','to the / at the (vowel)'],['aux','to the / at the (plural)'],
+['du','of the / from the (masculine)'],['de la','of the / from the (feminine)'],['de l\'','of the / from the (vowel)'],['des','of the / from the (plural)'],
+['Je vais au musée','I am going to the museum'],['Je parle au garçon','I am talking to the boy'],['Je suis au marché','I am at the market'],
+['Je suis à la bibliothèque','I am in the library'],['Tu vas à la gare ?','Are you going to the train station?'],['Je parle à la fille','I am talking to the girl'],
+['Je suis à l\'école','I am at school'],['Tu vas à l\'hôpital ?','Are you going to the hospital?'],['Je parle à l\'amie','I am talking to the friend'],
+['Je suis aux États-Unis','I am in the United States'],['Tu vas aux Philippines ?','Are you going to the Philippines?'],['Il assiste aux funérailles','He is attending the funeral'],
+['Je viens du restaurant','I am coming from the restaurant'],['Je parle du livre','I am talking about the book'],['Je viens du Nigeria','I come from Nigeria'],
+['Je viens de l\'Italie','I am coming from Italy'],['Je viens des Seychelles','I am coming from the Seychelles'],['Le professeur parle des recherches','The professor is talking about the research'],
+['Il est le frère de la présidente','He is the brother of the president'],
+['Je suis à Lagos','I am in Lagos'],['Je suis à Abuja','I am in Abuja'],['J\'habite à Port Harcourt','I live in Port Harcourt'],['J\'habite au Nigeria','I live in Nigeria'],
+['au Canada','in Canada'],['au Ghana','in Ghana'],['au Sénégal','in Senegal'],['en Suisse','in Switzerland'],['en France','in France'],['en Italie','in Italy'],['en Allemagne','in Germany'],
+['aux Pays-Bas','in the Netherlands'],['aux Philippines','in the Philippines'],['aux Seychelles','in the Seychelles']
+],
+extra:[
+['___ musée (to the museum)',['au','à la','aux'],0,'Musée is masculine and starts with a consonant.'],
+['Je suis ___ bibliothèque.',['à la','au','aux'],0,'Bibliothèque is feminine.'],
+['Tu vas ___ école ?',["à l'",'au','aux'],0,'École starts with a vowel.'],
+['Je suis ___ États-Unis.',['aux','au','à la'],0,'États-Unis is plural.'],
+['Je viens ___ restaurant.',['du','de la','des'],0,'De + le = du.'],
+['Je viens ___ Italie.',["de l'",'du','des'],0,'Italie starts with a vowel.'],
+['J\'habite ___ Lagos.',['à','au','en'],0,'Cities take à.'],
+['Je suis ___ Suisse.',['en','au','aux'],0,'Suisse is feminine.'],
+['Je suis ___ Canada.',['au','en','aux'],0,'Canada is masculine.'],
+['Which means "behind"?',['derrière','devant','avant'],0,'Think of the back.']
+]
+};
+</script>
+<script src="../index.js"></script>
+</body>
+</html>
