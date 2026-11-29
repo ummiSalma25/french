@@ -10,7 +10,12 @@ const TOPICS=[
 {id:'articles',t:'Les articles',d:'le, la, un, une, du, des',i:'fa-signature'},
 {id:'prepositions',t:'Les prépositions',d:'à, de, au, du and countries',i:'fa-location-dot'},
 {id:'pronoms',t:'Les pronoms',d:'je, tu, il, elle and common verbs',i:'fa-user-group'},
-{id:'pronoms-objets',t:'Les pronoms objets',d:'le, la, lui, y and en',i:'fa-arrows-left-right'},
+{id:'pronoms-objets',t:'Les pronoms objets',d:'le, la, lui and leur',i:'fa-arrows-left-right'},
+{id:'y-en',t:'Y et en',d:'Replacing places, things and amounts',i:'fa-location-arrow'},
+{id:'pronoms-doubles',t:'Deux pronoms ensemble',d:'Me le, la lui, leur en',i:'fa-layer-group'},
+{id:'pronoms-disjoints',t:'Les pronoms toniques',d:'moi, toi, lui and c\'est moi',i:'fa-user'},
+{id:'verbes',t:'Le verbe en français',d:'Moods, tenses and verb groups',i:'fa-clock-rotate-left'},
+{id:'quotidien',t:'Ma maison et ma journée',d:'Housing, daily routine, your week',i:'fa-house'},
 {id:'presentation',t:'Se présenter',d:'Introducing yourself',i:'fa-id-card'},
 {id:'tcf',t:'Le TCF',d:'How the exam works',i:'fa-graduation-cap'},
 {id:'exercices',t:'Exercices',d:'Fill-in practice, like your homework',i:'fa-pen-to-square'}
