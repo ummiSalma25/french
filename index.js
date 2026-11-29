@@ -83,7 +83,7 @@ function runQuiz(L,B){
       :q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}
     <details class="mt-2"><summary class="small">Need a hint?</summary><p class="small mb-0">${esc(q.h)}</p></details><div id="fb"></div>`;
     requestAnimationFrame(()=>box.querySelector('.bar span').style.width=((i+.001)/Q.length*100)+'%');
-    if(q.type){const a=$('#ans');a.focus();const go=()=>judge(norm(a.value)&&accept(q.a).includes(norm(a.value)),q.a);$('#chk').onclick=go;a.onkeydown=e=>e.key==='Enter'&&go()}
+    if(q.type){const a=$('#ans');a.focus();const go=()=>judge(norm(a.value)&&accept(q.a).includes(norm(a.value)),q.a);$('#chk').onclick=go;a.addEventListener('keydown',e=>{if(e.key==='Enter')go()})}
     else box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
       box.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(q.o[x.dataset.k]===q.a)x.classList.add('good')});
       const right=q.o[b.dataset.k]===q.a;if(!right)b.classList.add('bad');judge(right,q.a)});
