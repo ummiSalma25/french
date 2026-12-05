@@ -15,6 +15,8 @@ const TOPICS=[
 {id:'pronoms-doubles',t:'Deux pronoms ensemble',d:'Me le, la lui, leur en',i:'fa-layer-group'},
 {id:'pronoms-disjoints',t:'Les pronoms toniques',d:'moi, toi, lui and c\'est moi',i:'fa-user'},
 {id:'verbes',t:'Le verbe en français',d:'Moods, tenses and verb groups',i:'fa-clock-rotate-left'},
+{id:'verbes-groupes',t:'Les trois groupes de verbes',d:'-er, -ir and -re verbs',i:'fa-layer-group'},
+{id:'conjugaison',t:'Conjuguer : jouer',d:'Present, imperfect and future',i:'fa-person-running'},
 {id:'quotidien',t:'Ma maison et ma journée',d:'Housing, daily routine, your week',i:'fa-house'},
 {id:'presentation',t:'Se présenter',d:'Introducing yourself',i:'fa-id-card'},
 {id:'tcf',t:'Le TCF',d:'How the exam works',i:'fa-graduation-cap'},
