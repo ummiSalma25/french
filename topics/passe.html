@@ -1,0 +1,229 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le passé composé | Mon Français</title><link rel="stylesheet" href="../index.css"></head><body>
+<header class="page-head"><div class="container"><a href="../index.html" class="back">‹ All topics</a><h1>Le passé composé</h1><p>I ate • avoir and past participles</p></div></header>
+<main class="container"><div id="switch"></div><div id="learn"><button class="jump" onclick="document.querySelector('#switch').children[1].click()">Worked examples ›</button><div id="steps"></div></div>
+<div id="more"><h2>Worked examples</h2><details class="acc"><summary>Which part changes in the past?</summary><div class="ex"><p>An -er verb usually changes to -é. Many -ir verbs change to -i. Some -re verbs change to -u. Learn each unusual pair aloud. In a spoken question the words can stay in place while your voice rises.</p><button class="listen" data-say="Tu dors ?"><b lang="fr">Tu dors ?</b><span>Are you sleeping?</span></button><button class="listen" data-say="Tu as dormi ?"><b lang="fr">Tu as dormi ?</b><span>Did you sleep?</span></button><button class="listen" data-say="Tu dors encore ?"><b lang="fr">Tu dors encore ?</b><span>Are you still sleeping?</span></button><button class="listen" data-say="J’ai décidé."><b lang="fr">J’ai décidé.</b><span>I decided.</span></button><button class="listen" data-say="J’ai accueilli mes amis."><b lang="fr">J’ai accueilli mes amis.</b><span>I welcomed my friends.</span></button><button class="listen" data-say="J’ai cueilli des fleurs."><b lang="fr">J’ai cueilli des fleurs.</b><span>I picked flowers.</span></button><button class="listen" data-say="J’ai réussi."><b lang="fr">J’ai réussi.</b><span>I succeeded.</span></button><button class="listen" data-say="J’ai applaudi."><b lang="fr">J’ai applaudi.</b><span>I applauded.</span></button><button class="listen" data-say="J’ai investi."><b lang="fr">J’ai investi.</b><span>I invested.</span></button><button class="listen" data-say="J’ai menti."><b lang="fr">J’ai menti.</b><span>I lied.</span></button><button class="listen" data-say="J’ai entendu."><b lang="fr">J’ai entendu.</b><span>I heard.</span></button><button class="listen" data-say="J’ai perdu."><b lang="fr">J’ai perdu.</b><span>I lost.</span></button><button class="listen" data-say="J’ai vendu ma voiture."><b lang="fr">J’ai vendu ma voiture.</b><span>I sold my car.</span></button><button class="listen" data-say="Ils ont bâti une maison au coin de la rue."><b lang="fr">Ils ont bâti une maison au coin de la rue.</b><span>They built a house on the corner of the street.</span></button></div></details><h2>Review the lesson</h2><div id="review"></div><h2>More examples and explanations</h2><details class="acc"><summary>Does the last word ever change with avoir?</summary><div class="ex"><p>George a joué la chanson means George played the song. La chanson comes after joué. In la chanson que George a jouée (the song George played), the song now comes first. A direct object is the answer to “played what?” When it comes before the verb with avoir, the past participle usually matches it. Chanson is feminine, so jouée gets e.</p></div></details></div>
+<div id="vocab"></div><div id="quiz" class="quiz"></div></main>
+<script>const LESSON={
+ "id": "passe",
+ "vocab": [
+  [
+   "J’ai mangé",
+   "I ate",
+   "manger → mangé"
+  ],
+  [
+   "J’ai fini",
+   "I finished",
+   "finir → fini"
+  ],
+  [
+   "J’ai choisi",
+   "I chose",
+   "choisir → choisi"
+  ],
+  [
+   "J’ai bâti",
+   "I built",
+   "bâtir → bâti"
+  ],
+  [
+   "J’ai lu",
+   "I read",
+   "lire → lu"
+  ],
+  [
+   "J’ai ouvert",
+   "I opened",
+   "ouvrir → ouvert"
+  ],
+  [
+   "J’ai offert",
+   "I offered",
+   "offrir → offert"
+  ],
+  [
+   "J’ai couvert",
+   "I covered",
+   "couvrir → couvert"
+  ],
+  [
+   "J’ai découvert",
+   "I discovered",
+   "découvrir → découvert"
+  ],
+  [
+   "J’ai recouvert",
+   "I covered again",
+   "recouvrir → recouvert"
+  ],
+  [
+   "J’ai couru",
+   "I ran",
+   "courir → couru"
+  ],
+  [
+   "J’ai dormi",
+   "I slept",
+   "dormir → dormi"
+  ],
+  [
+   "J’ai attendu",
+   "I waited",
+   "attendre → attendu"
+  ],
+  [
+   "J’ai pris",
+   "I took",
+   "prendre → pris"
+  ],
+  [
+   "J’ai fait",
+   "I did",
+   "faire → fait"
+  ],
+  [
+   "J’ai vu",
+   "I saw",
+   "voir → vu"
+  ],
+  [
+   "J’ai eu",
+   "I had",
+   "avoir → eu"
+  ],
+  [
+   "J’ai été",
+   "I was",
+   "être → été"
+  ],
+  [
+   "Tu dors ?",
+   "Are you sleeping?"
+  ],
+  [
+   "Tu as dormi ?",
+   "Did you sleep?"
+  ],
+  [
+   "Tu dors encore ?",
+   "Are you still sleeping?"
+  ],
+  [
+   "J’ai décidé.",
+   "I decided."
+  ],
+  [
+   "J’ai accueilli mes amis.",
+   "I welcomed my friends."
+  ],
+  [
+   "J’ai cueilli des fleurs.",
+   "I picked flowers."
+  ],
+  [
+   "J’ai réussi.",
+   "I succeeded."
+  ],
+  [
+   "J’ai applaudi.",
+   "I applauded."
+  ],
+  [
+   "J’ai investi.",
+   "I invested."
+  ],
+  [
+   "J’ai menti.",
+   "I lied."
+  ],
+  [
+   "J’ai entendu.",
+   "I heard."
+  ],
+  [
+   "J’ai perdu.",
+   "I lost."
+  ],
+  [
+   "J’ai vendu ma voiture.",
+   "I sold my car."
+  ],
+  [
+   "Ils ont bâti une maison au coin de la rue.",
+   "They built a house on the corner of the street."
+  ]
+ ],
+ "cols": [
+  "French",
+  "English",
+  "Verb"
+ ],
+ "steps": [
+  [
+   "Is the meal over?",
+   "Imagine your friend calls at lunchtime. While eating you say je mange. Once the plate is empty, you can say j’ai mangé. This way of telling what happened is called le passé composé. Passé means past. Composé means built with more than one part.",
+   "Je mange. J’ai mangé.",
+   "I’m eating. I ate.",
+   "",
+   "Which sentence describes a completed meal?",
+   "J’ai mangé.",
+   "Je mange.",
+   "J’ai mangé can mean I ate or I have eaten. The meal is over."
+  ],
+  [
+   "Build the sentence",
+   "Start with je (I). Manger takes the helper avoir. With je that becomes j’ai. Now replace er in manger with é. You get mangé, meaning eaten here. This last piece is called the past participle, or le participe passé.",
+   "J’ai mangé du riz.",
+   "I ate rice.",
+   "",
+   "Which part means eaten?",
+   "mangé",
+   "ai",
+   "Ai helps form the past. Mangé names the completed action."
+  ],
+  [
+   "Change the person",
+   "Keep mangé. Change the helper to match the person. Tu as mangé means you ate. Elle a mangé means she ate. Nous avons mangé means we ate.",
+   "Elles ont mangé.",
+   "They ate.",
+   "",
+   "Vous ___ mangé.",
+   "avez",
+   "avons",
+   "Vous goes with avez. Nous goes with avons. Mangé stays the same in both examples."
+  ],
+  [
+   "What if the verb ends in ir?",
+   "For a regular group two verb like finir remove ir and add i. You get fini. Choisir becomes choisi. Some other verbs need their own form. Lire (to read) becomes lu. Ouvrir (to open) becomes ouvert.",
+   "J’ai fini. J’ai lu un livre.",
+   "I finished. I read a book.",
+   "",
+   "Which means I chose?",
+   "J’ai choisi.",
+   "J’ai choisir.",
+   "Choisir becomes choisi. Use this form after the helper."
+  ],
+  [
+   "Was eating or ate?",
+   "Set the scene first. Je mangeais means I was eating. That action was already happening. Then the phone rang. Use the completed past to tell the event that happened during the meal.",
+   "Je mangeais quand le téléphone a sonné.",
+   "I was eating when the phone rang.",
+   "",
+   "Which words describe the background action?",
+   "Je mangeais",
+   "a sonné",
+   "Mangeais tells us what was already happening. A sonné tells us what happened next."
+  ],
+  [
+   "Say it didn’t happen",
+   "To make the past negative, put ne before the helper and pas after it. Ne shortens to n’ before ai. Leave mangé after pas.",
+   "Je n’ai pas mangé.",
+   "I didn’t eat.",
+   "",
+   "What sits between n’ and pas?",
+   "ai",
+   "mangé",
+   "The helper ai goes inside the pair. Mangé comes after pas."
+  ]
+ ]
+}</script><script src="../index.js"></script></body></html>

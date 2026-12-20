@@ -1,71 +1,215 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#d83067">
-<title>Les alphabets | Mon Français</title>
-<link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png"><link rel="shortcut icon" href="../favicon/favicon.ico" type="image/x-icon"><link rel="manifest" href="../favicon/site.webmanifest">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link href="../index.css" rel="stylesheet">
-<script src="https://kit.fontawesome.com/4f82f7d87a.js" crossorigin="anonymous"></script>
-</head>
-<body>
-<nav class="navbar sticky-top">
-  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fa-solid fa-feather-pointed me-2"></i>Mon Français</a></div>
-</nav>
-
-<header class="page-head">
-  <div class="container">
-    <a class="back" href="../index.html"><i class="fa-solid fa-arrow-left me-1"></i>All topics</a>
-    <h1 class="mt-2">Les alphabets</h1>
-    <p>The 26 letters and how French says them</p>
-  </div>
-</header>
-
-<main class="container py-5">
-  <section class="note">
-    <h2>The big idea</h2>
-    <p>French uses the same 26 letters as English, but the letters have different names. Learning these names helps you spell your name, an email or an address out loud, which comes up a lot in conversation and in the speaking exam.</p>
-  </section>
-
-  <section class="note">
-    <h2>Vowels and consonants</h2>
-    <p>French has 6 vowels (<b>les voyelles</b>): <b>A, E, I, O, U, Y</b>. Every other letter is a consonant: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Z.</p>
-    <div class="tip"><i class="fa-solid fa-lightbulb"></i>The letter <b>Y</b> is called <b>i grec</b> (ee-grek), which means "Greek i". It counts as a vowel.</div>
-  </section>
-
-  <h2 class="mt-5 mb-3">The alphabet</h2>
-  <p class="small">Tap the speaker to hear each letter.</p>
-  <div id="vocab" class="table-wrap"></div>
-
-  <h2 class="mt-5 mb-3">Test yourself</h2>
-  <div id="quiz" class="quiz"></div>
-</main>
-
-<footer>Keep going, one topic at a time.</footer>
-<script>
-const LESSON={
-id:'alphabets',
-cols:['Letter','Say it like',''],
-q1:v=>`How do you say the letter ${v[0]} in French?`,
-q2:v=>`Which letter is said "${v[1]}"?`,
-q3:v=>`Type the letter that is said "${v[1]}"`,
-vocab:[
-['A','ah',''],['B','bay',''],['C','say',''],['D','day',''],['E','uh',''],['F','eff',''],['G','zhay',''],
-['H','ash',''],['I','ee',''],['J','zhee',''],['K','kah',''],['L','el',''],['M','em',''],['N','en',''],
-['O','oh',''],['P','pay',''],['Q','koo',''],['R','air',''],['S','ess',''],['T','tay',''],['U','oo',''],
-['V','vay',''],['W','doo-bluh-vay',''],['X','eeks',''],['Y','ee-grek',''],['Z','zed','']
-],
-extra:[
-['How many vowels does French have?',['4','5','6'],2,'A, E, I, O, U and Y.'],
-['Which one is a vowel?',['Y','K','V'],0,'The "Greek i".'],
-['Which one is NOT a vowel?',['E','O','H'],2,'Vowels are A, E, I, O, U, Y.'],
-['What is the French name for the letter Y?',['i grec','zed','double vay'],0,'Greek i.']
-]
-};
-</script>
-<script src="../index.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L’alphabet | Mon Français</title><link rel="stylesheet" href="../index.css"></head><body>
+<header class="page-head"><div class="container"><a href="../index.html" class="back">‹ All topics</a><h1>L’alphabet</h1><p>The 26 letters and how French says them</p></div></header>
+<main class="container"><div id="switch"></div><div id="learn"><button class="jump" onclick="document.querySelector('#switch').children[1].click()">Worked examples ›</button><div id="steps"></div></div>
+<div id="more"><h2>Worked examples</h2><details class="acc"><summary>Letters you hear when words meet</summary><div class="ex"><p>When a normally silent final letter joins the next word in speech, that’s called liaison. In les amis you hear a z between the words. When you actually remove a written vowel and use an apostrophe, that’s called elision. Listen to both.</p><button class="listen" data-say="les amis"><b lang="fr">les amis</b><span>the friends (listen for z)</span></button><button class="listen" data-say="les enfants"><b lang="fr">les enfants</b><span>the children (listen for z)</span></button><button class="listen" data-say="vous utilisez"><b lang="fr">vous utilisez</b><span>you use (listen for z)</span></button><button class="listen" data-say="ils utilisent"><b lang="fr">ils utilisent</b><span>they use (listen for z)</span></button><button class="listen" data-say="j’utilise"><b lang="fr">j’utilise</b><span>I use (je loses e)</span></button><button class="listen" data-say="l’histoire"><b lang="fr">l’histoire</b><span>the story (la loses a)</span></button></div></details><h2>Review the lesson</h2><div id="review"></div><h2>More examples and explanations</h2><details class="acc"><summary>The sound inside a word</summary><div class="ex"><p>The letter S is called “ess”, but Salma starts with a short s sound. When spelling, say the names. When reading a word, listen to the sounds together. G sounds roughly like English “zhay” as a letter name. J sounds like “zhee”.</p></div></details></div>
+<div id="vocab"></div><div id="quiz" class="quiz"></div></main>
+<script>const LESSON={
+ "id": "alphabets",
+ "vocab": [
+  [
+   "A",
+   "ah",
+   ""
+  ],
+  [
+   "B",
+   "bay",
+   ""
+  ],
+  [
+   "C",
+   "say",
+   ""
+  ],
+  [
+   "D",
+   "day",
+   ""
+  ],
+  [
+   "E",
+   "uh",
+   ""
+  ],
+  [
+   "F",
+   "eff",
+   ""
+  ],
+  [
+   "G",
+   "zhay",
+   ""
+  ],
+  [
+   "H",
+   "ash",
+   ""
+  ],
+  [
+   "I",
+   "ee",
+   ""
+  ],
+  [
+   "J",
+   "zhee",
+   ""
+  ],
+  [
+   "K",
+   "kah",
+   ""
+  ],
+  [
+   "L",
+   "el",
+   ""
+  ],
+  [
+   "M",
+   "em",
+   ""
+  ],
+  [
+   "N",
+   "en",
+   ""
+  ],
+  [
+   "O",
+   "oh",
+   ""
+  ],
+  [
+   "P",
+   "pay",
+   ""
+  ],
+  [
+   "Q",
+   "k + French u",
+   ""
+  ],
+  [
+   "R",
+   "air",
+   ""
+  ],
+  [
+   "S",
+   "ess",
+   ""
+  ],
+  [
+   "T",
+   "tay",
+   ""
+  ],
+  [
+   "U",
+   "say ee with rounded lips",
+   ""
+  ],
+  [
+   "V",
+   "vay",
+   ""
+  ],
+  [
+   "W",
+   "doo-bluh-vay",
+   ""
+  ],
+  [
+   "X",
+   "eeks",
+   ""
+  ],
+  [
+   "Y",
+   "ee-grek",
+   ""
+  ],
+  [
+   "Z",
+   "zed",
+   ""
+  ],
+  [
+   "les amis",
+   "the friends (listen for z)"
+  ],
+  [
+   "les enfants",
+   "the children (listen for z)"
+  ],
+  [
+   "vous utilisez",
+   "you use (listen for z)"
+  ],
+  [
+   "ils utilisent",
+   "they use (listen for z)"
+  ],
+  [
+   "j’utilise",
+   "I use (je loses e)"
+  ],
+  [
+   "l’histoire",
+   "the story (la loses a)"
+  ]
+ ],
+ "cols": [
+  "Letter",
+  "Say it like",
+  ""
+ ],
+ "steps": [
+  [
+   "The letter and its name",
+   "French uses the same 26 basic letters as English. Think about W. In English you call it “double you”. French calls it double vé. The shape stays the same.",
+   "A, B, C, D",
+   "Roughly ah, bay, say, day",
+   "",
+   "Which letter has a name that sounds like “bay”?",
+   "B",
+   "A",
+   "A sounds like ah. B sounds roughly like bay."
+  ],
+  [
+   "What is a vowel?",
+   "Say ah without closing your lips. Air flows freely. This is a vowel sound. The French vowel letters are a, e, i, o, u and y. The remaining letters, such as b, m and t, are called consonants.",
+   "A, E, I, O, U, Y",
+   "The six vowel letters",
+   "",
+   "Which is a vowel letter?",
+   "I",
+   "M",
+   "I is a vowel. To start the sound m, you bring your lips together."
+  ],
+  [
+   "I, U and OU",
+   "The name of I sounds like ee. To make French u, hold the ee sound while rounding your lips. Ou is a pair of letters that makes the oo sound in food. Listen for the difference.",
+   "tu, tout",
+   "you, everything",
+   "",
+   "Which spelling makes the oo sound in food?",
+   "ou",
+   "u",
+   "Tout has the rounded oo sound. Tu has the French u sound."
+  ],
+  [
+   "Spelling your name",
+   "When someone wants the spelling, say the letter names one at a time. Comment ça s’écrit ? means How do you spell it? A name can sound quite different when you spell it aloud.",
+   "S, A, L, M, A",
+   "Salma, letter by letter",
+   "",
+   "Which letter comes straight after A in Salma?",
+   "L",
+   "M",
+   "The order is S, A, L, M, A. Tap the example to hear the names."
+  ]
+ ]
+}</script><script src="../index.js"></script></body></html>
